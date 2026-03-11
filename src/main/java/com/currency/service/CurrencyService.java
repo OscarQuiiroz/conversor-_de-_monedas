@@ -12,7 +12,7 @@ import java.net.http.HttpResponse;
 
 public class CurrencyService {
 
-    private static final String API_KEY = "5f7e6ec8a3041f51c55478d1";
+    private static final String API_KEY = "TU_API_KEY";
     private static final String URL = "https://v6.exchangerate-api.com/v6/";
 
     public ExchangeResponse getRates(String baseCurrency) {

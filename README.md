@@ -1,4 +1,4 @@
-# Conversor de Divisas en Java 17 💱
+# Conversor de monedas en Java 17
 
 Aplicación de consola desarrollada en **Java 17** que permite convertir divisas utilizando la API pública de **ExchangeRate API**.
 
@@ -17,17 +17,6 @@ El programa consume un servicio REST para obtener los tipos de cambio actuales y
 API utilizada:
 
 https://v6.exchangerate-api.com
-
----
-
-### Descripción de componentes
-
-| Clase | Descripción |
-|-----|-----|
-| Main | Punto de entrada del programa y menú interactivo |
-| CurrencyService | Consumidor de la API de tasas de cambio |
-| ExchangeResponse | Modelo que representa la respuesta JSON |
-| CurrencyConverter | Lógica de conversión de divisas |
 
 ---
 
@@ -62,8 +51,8 @@ private static final String API_KEY = "TU_API_KEY_REAL";
 
 ```java
 Selecciona una opción: 1
-Ingresa la cantidad a convertir: 100
+Ingresa la cantidad a convertir: 2
 
 Resultado:
-100 USD = 145225 ARS
+2 USD = 72,612.5 ARS
 ```
